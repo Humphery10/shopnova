@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopNova — Your Next Online Shop</title>
+  <!-- Tailwind CSS (via CDN for quick start; for production, install via PostCSS) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Optional: customize Tailwind theme on the fly
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              light: '#7c5cff',
+              DEFAULT: '#7c5cff',
+              dark: '#5b3eea',
+            },
+            accent: '#22d3ee',
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-gray-950 text-gray-100 min-h-screen antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-black/60 border-b border-white/10">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-tr from-brand.light to-brand.dark flex items-center justify-center text-white font-bold">S</span>
+        <span class="text-xl font-semibold tracking-tight">ShopNova</span>
+      </a>
+
+      <!-- Nav (hidden on small screens) -->
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="#collections" class="hover:text-white/90">Products</a>
+        <a href="#about" class="hover:text-white/90">About</a>
+        <a href="#contact" class="hover:text-white/90">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <a href="#collections" class="hidden md:inline-block bg-brand text-white font-semibold px-4 py-2 rounded-full hover:bg-brand-dark transition">Shop Now</a>
+
+      <!-- Mobile menu button (optional) -->
+      <button class="md:hidden text-white focus:outline-none" aria-label="Open menu">
+        <!-- simple hamburger -->
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="container mx-auto px-4 py-16 grid grid-cols-1 lg:grid-cols-2 items-center gap-12" aria-label="Hero section">
+      <!-- Text -->
+      <div class="space-y-6">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-sm uppercase tracking-wider text-white/90">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          Free shipping over $50
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+          Discover curated tech, fashion, and home goods
+        </h1>
+        <p class="text-gray-300 max-w-md">
+          Shop high-quality essentials with fast delivery, simple returns, and 24/7 support. Hand-picked items from trusted brands to upgrade your everyday.
+        </p>
+
+        <!-- CTA buttons -->
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#collections" class="bg-brand text-white font-semibold px-6 py-3 rounded-full hover:bg-brand-dark transition">Shop the Collection</a>
+          <button class="bg-white/10 border border-white/20 text-white font-semibold px-4 py-2 rounded-full hover:bg-white/20 transition" aria-label="Learn more">
+            Learn More
+          </button>
+        </div>
+
+        <!-- Social proof -->
+        <p class="text-sm text-gray-300">
+          Trusted by thousands of customers worldwide
+        </p>
+      </div>
+
+      <!-- Visual -->
+      <div class="relative">
+        <div class="rounded-2xl overflow-hidden bg-gradient-to-br from-gray-800 to-gray-900 p-6 shadow-xl">
+          <!-- Hero device mockup or collage -->
+          <img src="https://images.unsplash.com/photo-1505740106533-235bd2be7d1f?q=80&w=1200&auto=format&fit=crop" alt="" class="w-full h-96 object-cover rounded-xl" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="collections" class="bg-gradient-to-br from-black/60 to-black/40 pt-8 pb-16">
+      <div class="container mx-auto px-4">
+        <div class="flex items-end justify-between flex-wrap gap-4 mb-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold">Trending Products</h2>
+            <p class="text-gray-300">Curated picks loved by our community.</p>
+          </div>
+          <a href="#collections" class="text-brand font-semibold hover:underline">View all</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Product Card 1 -->
+          <article class="bg-gray-800/60 rounded-xl overflow-hidden border border-white/10">
+            <div class="h-48 bg-gray-700 flex items-center justify-center">
+              <img src="smatch watch.avif" alt="Product 1" class="object-cover h-full w-full"/>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <h3 class="font-semibold">Smartwatch Pro X</h3>
+              <span class="text-sm text-gray-300">Fitness tracking • Waterproof</span>
+              <div class="flex items-center justify-between mt-2">
+                <span class="font-bold text-white">$199</span>
+                <button class="bg-brand text-white font-semibold px-3 py-2 rounded-full hover:bg-brand-dark">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="bg-gray-800/60 rounded-xl overflow-hidden border border-white/10">
+            <div class="h-48 bg-gray-700 flex items-center justify-center">
+              <img src="headphone2.jpg" alt="Product 2" class="object-cover h-full w-full"/>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <h3 class="font-semibold">Noise-Cancel Headphones</h3>
+              <span class="text-sm text-gray-300">40h Battery • Comfort-fit</span>
+              <div class="flex items-center justify-between mt-2">
+                <span class="font-bold text-white">$149</span>
+                <button class="bg-brand text-white font-semibold px-3 py-2 rounded-full hover:bg-brand-dark">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="bg-gray-800/60 rounded-xl overflow-hidden border border-white/10">
+            <div class="h-48 bg-gray-700 flex items-center justify-center">
+              <img src="speaker.webp" alt="Product 3" class="object-cover h-full w-full"/>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <h3 class="font-semibold">Smart Home Speaker</h3>
+              <span class="text-sm text-gray-300">Voice assistant • Multi-room</span>
+              <div class="flex items-center justify-between mt-2">
+                <span class="font-bold text-white">$89</span>
+                <button class="bg-brand text-white font-semibold px-3 py-2 rounded-full hover:bg-brand-dark">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="bg-gray-800/60 rounded-xl overflow-hidden border border-white/10">
+            <div class="h-48 bg-gray-700 flex items-center justify-center">
+              <img src="jacket.webp" alt="Product 4" class="object-cover h-full w-full"/>
+            </div>
+            <div class="p-4 flex flex-col gap-2">
+              <h3 class="font-semibold">Runner's Jacket</h3>
+              <span class="text-sm text-gray-300">Waterproof • Breathable</span>
+              <div class="flex items-center justify-between mt-2">
+                <span class="font-bold text-white">$119</span>
+                <button class="bg-brand text-white font-semibold px-3 py-2 rounded-full hover:bg-brand-dark">Add</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+  </main>
+
+  <footer id="contact" class="mt-20">
+    <div class="container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- About / Brand -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-8 h-8 rounded-full bg-brand flex items-center justify-center font-bold">S</span>
+          <span class="font-semibold text-xl">ShopNova</span>
+        </div>
+        <p class="text-gray-300">
+          ShopNova is your destination for thoughtfully curated products—tech, fashion, and home goods delivered fast.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="mb-3 font-semibold">Support</h4>
+        <ul class="space-y-2 text-gray-300">
+          <li><a href="#about" class="hover:underline">Help Center</a></li>
+          <li><a href="#collections" class="hover:underline">Returns</a></li>
+          <li><a href="#contact" class="hover:underline">Shipping</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div>
+        <h4 class="mb-3 font-semibold">Newsletter</h4>
+        <p class="text-gray-300 mb-4">Get the latest updates and exclusive offers.</p>
+        <form class="flex flex-wrap gap-2">
+          <input type="email" placeholder="Your email" aria-label="Email" class="flex-1 min-w-[180px] px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white" />
+          <button type="submit" class="px-4 py-2 rounded-full bg-brand text-white font-semibold">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 mt-6 pt-4 text-center text-gray-400 text-sm">
+      © 2026 ShopNova. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
